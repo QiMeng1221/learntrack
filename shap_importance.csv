@@ -1,0 +1,12 @@
+Feature,Mean_Abs_SHAP,Importance_Pct,Feature_Group
+nevents,2.2508204,29.776716,Learning Behaviors
+ndays_act,1.8974138,25.101406,Learning Behaviors
+nchapters,1.5004659,19.850073,Learning Behaviors
+explored,0.68129236,9.013002,Learning Behaviors
+course_id,0.5287191,6.9945693,Course Context
+nplay_video,0.27733457,3.6689346,Learning Behaviors
+final_cc_cname_DI,0.27539364,3.6432576,Student Background
+LoE_DI,0.07701056,1.0187936,Student Background
+gender,0.037596818,0.49737856,Student Background
+nforum_posts,0.025136068,0.3325319,Learning Behaviors
+viewed,0.007811641,0.103342324,Learning Behaviors
